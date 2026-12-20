@@ -33,6 +33,3 @@ node_modules
 
 # Runtime configuration for swagger app
 config/runtime.yaml
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
